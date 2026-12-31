@@ -22,12 +22,53 @@ SOFTWARE.
 
 ---
 
+## Scope of the MIT License
+
+The MIT License above covers only the original work of this repository's
+author: `convert.py` and the text of the documentation. It does not cover, and
+grants no rights in, the third-party material described below.
+
 ## Cityscapes Dataset
 
-This project uses data from the [Cityscapes Dataset](https://www.cityscapes-dataset.com/), which is subject to the following terms:
+The following files contain, or are derived from, data of the
+[Cityscapes Dataset](https://www.cityscapes-dataset.com/):
 
-- The dataset can only be used for non-commercial purposes.
-- You must provide proper attribution to the [Cityscapes Dataset](https://www.cityscapes-dataset.com/license/).
-- If you adapt or modify the data, you must distribute your contributions under the same license.
-- For more information, see the [Cityscapes License Agreement](https://www.cityscapes-dataset.com/license/).
+- `cityscapes_yolo/` (images and the annotations converted from them)
+- `result_example/train_batch*.jpg` and `result_example/val_batch*.jpg`
+- `yolov8_cityscapes_.gif`
+
+These files are NOT licensed under the MIT License. Their use is governed
+solely by the Cityscapes Terms of Use and License Agreement, and all rights not
+expressly granted there are reserved by the dataset owners (Daimler AG, MPI
+Informatics, TU Darmstadt):
+
+https://www.cityscapes-dataset.com/license/
+
+That text is authoritative. Among other things, it provides that:
+
+- the dataset is made available for non-commercial purposes only, and neither
+  the dataset nor any derivative work may be used for commercial purposes;
+- a reference to the Cityscapes Dataset must be included in any work that
+  makes use of the dataset;
+- the dataset and modified versions of it must not be distributed; derivative
+  works may be distributed only as far as they are abstract representations of
+  the dataset (such as models trained on it) and do not allow the dataset to
+  be recovered.
+
+Do not copy or redistribute the files listed above. To work with Cityscapes,
+register at the official website and download the dataset there.
+
+## Ultralytics YOLOv8
+
+The model files in `result_example/weights/` were trained with
+[Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics), starting from
+its pretrained `yolov8n-seg.pt` checkpoint. Ultralytics software is licensed
+under the GNU AGPL-3.0 License (or the Ultralytics Enterprise License), and
+Ultralytics states that models trained with it are covered by AGPL-3.0 as well:
+
+https://www.ultralytics.com/license
+
+These model files are therefore NOT licensed under the MIT License. Because
+they were trained on Cityscapes data, the Cityscapes restriction to
+non-commercial use applies to them in addition.
 

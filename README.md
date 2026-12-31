@@ -19,17 +19,21 @@ Below is the GIF.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE.txt](LICENSE.txt) file for details.
+Different parts of this repository are under different terms - see [LICENSE.txt](LICENSE.txt) for details.
+
+- **Code and documentation** (`convert.py`, this README): MIT License.
+- **Cityscapes-derived files** (`cityscapes_yolo/`, the `train_batch*` / `val_batch*` images in `result_example/`, and the GIF): not covered by the MIT License. They are subject to the [Cityscapes Terms of Use and License Agreement](https://www.cityscapes-dataset.com/license/).
+- **Model files** (`result_example/weights/`): trained with [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics), which is licensed under AGPL-3.0. According to [Ultralytics](https://www.ultralytics.com/license), models trained with it are covered by AGPL-3.0 as well, so these files are not covered by the MIT License. The Cityscapes restriction to non-commercial use applies to them in addition.
 
 ## Attribution and Usage
 
-This project uses data from the [Cityscapes Dataset](https://www.cityscapes-dataset.com/). The usage of this dataset is subject to the following terms:
+This project uses data from the [Cityscapes Dataset](https://www.cityscapes-dataset.com/) [1]. Its use is governed by the [Cityscapes Terms of Use and License Agreement](https://www.cityscapes-dataset.com/license/), which is the authoritative text. Among other things:
 
-- The dataset can only be used for non-commercial purposes.
-- Proper attribution to the [Cityscapes Dataset](https://www.cityscapes-dataset.com/license/) is required.
-- Any modifications or adaptations to the data must be distributed under the same license.
+- The dataset may be used for non-commercial purposes only. Neither the dataset nor any derivative work may be used for commercial purposes.
+- A reference to the Cityscapes Dataset must be included in any work that makes use of it.
+- The dataset and modified versions of it must not be distributed. Models trained on it may be distributed as abstract representations of the dataset, as long as they do not allow the dataset to be recovered.
 
-For more details, please refer to the [Cityscapes License Agreement](https://www.cityscapes-dataset.com/license/).
+To work with Cityscapes, register at the official website and download the dataset there. Do not copy or redistribute the Cityscapes-derived files of this repository.
 
 
 ##  Cites
