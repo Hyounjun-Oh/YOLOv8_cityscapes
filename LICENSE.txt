@@ -30,17 +30,14 @@ grants no rights in, the third-party material described below.
 
 ## Cityscapes Dataset
 
-The following files contain, or are derived from, data of the
-[Cityscapes Dataset](https://www.cityscapes-dataset.com/):
+This repository does not include images or annotations of the
+[Cityscapes Dataset](https://www.cityscapes-dataset.com/). `convert.py` is
+meant to be run on a copy of the dataset that you obtain yourself, and the MIT
+License above grants no rights in the dataset.
 
-- `cityscapes_yolo/` (images and the annotations converted from them)
-- `result_example/train_batch*.jpg` and `result_example/val_batch*.jpg`
-- `yolov8_cityscapes_.gif`
-
-These files are NOT licensed under the MIT License. Their use is governed
-solely by the Cityscapes Terms of Use and License Agreement, and all rights not
-expressly granted there are reserved by the dataset owners (Daimler AG, MPI
-Informatics, TU Darmstadt):
+The use of the dataset is governed solely by the Cityscapes Terms of Use and
+License Agreement, and all rights not expressly granted there are reserved by
+the dataset owners (Daimler AG, MPI Informatics, TU Darmstadt):
 
 https://www.cityscapes-dataset.com/license/
 
@@ -55,8 +52,8 @@ That text is authoritative. Among other things, it provides that:
   the dataset (such as models trained on it) and do not allow the dataset to
   be recovered.
 
-Do not copy or redistribute the files listed above. To work with Cityscapes,
-register at the official website and download the dataset there.
+To work with Cityscapes, register at the official website and download the
+dataset there.
 
 ## Ultralytics YOLOv8
 
